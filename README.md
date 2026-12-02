@@ -6,7 +6,7 @@ I enjoy working on complex problems, debugging issues, and understanding what's 
 
 Over the years, I've worked on production applications involving printer integration, hardware connectivity, firmware updates, and application performance.
 
-### What I work with
+### Technologies I work with
 
 - Kotlin, Java
 - Android SDK, Jetpack Compose, XML
@@ -16,19 +16,38 @@ Over the years, I've worked on production applications involving printer integra
 - Firebase, REST APIs
 - Bluetooth and hardware integration
 
-### A little more about my work
+### What I do
 
-- Building and maintaining Android applications.
-- Finding and fixing complex production bugs.
-- Working with different hardware and communication protocols.
-- Improving application stability and performance.
-- Exploring AI integration and building my own software products.
+- Build and maintain Android applications.
+- Investigate and fix complex production issues.
+- Work with hardware integrations and communication protocols.
+- Improve application stability and performance.
+- Explore new technologies and build independent software products.
 
 ### Currently exploring
 
 AI-powered applications and new ways to build useful software products.
 
+---
+
+## Personal Projects
+
+### Mathez – Android Game
+
+An Android game project that I built independently.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/raju8964/rajutechlab/main/mathez_banner.webp" width="400" alt="Mathez game banner"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/raju8964/rajutechlab/main/mathez_leaderboard.webp" width="250" alt="Mathez leaderboard"/>
+</p>
+
+---
+
 ### Get in touch
 
 - Email: developapp89@gmail.com
-- GitHub: https://github.com/raju8964
+- GitHub: [github.com/raju8964](https://github.com/raju8964)
+- LinkedIn: Add your profile URL
