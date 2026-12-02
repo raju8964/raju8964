@@ -49,5 +49,5 @@ An Android game project that I built independently.
 ### Get in touch
 
 - Email: developapp89@gmail.com
-- GitHub: [github.com/raju8964](https://github.com/raju8964)
-- LinkedIn: Add your profile URL
+- GitHub: https://github.com/raju8964
+- LinkedIn: [linkedIn](https://www.linkedin.com/in/raju-manjhi-413652132)
